@@ -1,9 +1,9 @@
 # ماژول ۰۶: قابلیت‌های پیشرفته CLI
 # Module 06: Advanced CLI Features
 
-تمامی قابلیت‌های این ماژول مستقیماً بر اساس باینری نصب‌شده **`grok 2.0.31»** و مستندات رسمی **`docs.grok.com/build»** راستی‌آزمایی شده‌اند. هیچ قابلیتی حدس زده نشده یا از ابزارهای دیگر (مانند Claude Code یا Codex) کپی نشده است.
+تمامی قابلیت‌های این ماژول مستقیماً بر اساس باینری نصب‌شده **`grok 2.0.31`** و مستندات رسمی **`docs.grok.com/build`** راستی‌آزمایی شده‌اند. هیچ قابلیتی حدس زده نشده یا از ابزارهای دیگر (مانند Claude Code یا Codex) کپی نشده است.
 
-Every feature in this module is verified directly against **`grok 2.0.31»** and official **`docs.grok.com/build»** documentation—no invented flags or borrowed features.
+Every feature in this module is verified directly against **`grok 2.0.31`** and official **`docs.grok.com/build`** documentation—no invented flags or borrowed features.
 
 ## درس‌ها / Lessons
 

@@ -1,7 +1,7 @@
 # ماژول ۰۸: بهترین روش‌ها و اشتباهات رایج
 # Module 08: Best Practices & Common Mistakes
 
-این ماژول چک‌لیست طلایی استفاده حرفه‌ای، اقتصادی و ایمن از Grok CLI در محیط‌های تولیدی و تیمی است: از بهینه‌سازی توکن و کیفیت کد تا حفاظت از اسرار (`.env» و کلیدهای SSH) و استفاده از Git Checkpointها.
+این ماژول چک‌لیست طلایی استفاده حرفه‌ای، اقتصادی و ایمن از Grok CLI در محیط‌های تولیدی و تیمی است: از بهینه‌سازی توکن و کیفیت کد تا حفاظت از اسرار (`.env` و کلیدهای SSH) و استفاده از Git Checkpointها.
 
 This module provides a production-grade checklist for cost-effective, high-quality, and secure use of Grok CLI: prompt precision, context economy, secret protection, Git checkpoints, and verification discipline.
 

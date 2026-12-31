@@ -1,6 +1,6 @@
 # برگه تقلب Grok CLI / Grok CLI Practical Cheatsheet
 
-مرجع سریع پرکاربردترین دستورات ترمینال، دستورات اسلش (Slash Commands) و میان‌برهای کلیدی در **Grok CLI `2.0.31»**.
+مرجع سریع پرکاربردترین دستورات ترمینال، دستورات اسلش (Slash Commands) و میان‌برهای کلیدی در **Grok CLI `2.0.31`**.
 
 ---
 
@@ -62,23 +62,23 @@ grok export <id> out.md        # خروجی Markdown از سشن / Export transc
 
 | دستور / Command | کاربرد / Purpose |
 | --- | --- |
-| `/plan [desc]» | ورود به حالت برنامه‌ریزی / Enter Plan mode |
-| `/view-plan» | مشاهده مجدد طرح ذخیره‌شده / Reopen saved plan |
-| `/context» | بررسی میزان مصرف پنجره کانتکست / Check context usage |
-| `/compact [hint]» | فشرده‌سازی تاریخچه گفتگو / Compact conversation history |
-| `/rewind» | بازگشت به یک پرامپت قبلی (فایل‌ها دست‌نخورده می‌مانند) / Rewind conversation |
-| `/new» (یا `/clear») | شروع سشن جدید تمیز / Start a clean new session |
-| `/fork [--worktree]» | انشعاب سشن فعلی به یک سشن موازی / Fork session |
-| `/btw <question>» | پرسش جانبی بدون قطع کردن کار اصلی / Side question |
-| `/goal <objective>» | اجرای هدف‌محور چنددوره‌ای تا تحقق شرط پایان / Autonomous goal loop |
-| `/model <name>» | تغییر مدل فعال / Switch model |
-| `/effort» | تنظیم سطح استدلال مدل / Set reasoning effort |
-| `/usage» | مشاهده مصرف اعتبار / Check credit usage |
-| `/remember <note>» | ذخیره یک نکته در حافظه / Save memory note |
-| `/memory» | مرور و مدیریت حافظه‌ها / Browse memories |
-| `/skills», `/hooks», `/mcps», `/plugins» | باز کردن پنجره مدیریت افزونه‌ها روی تب مربوطه / Extensions modal |
-| `/settings» | باز کردن تنظیمات TUI / Open settings modal |
-| `/quit» (یا `/exit») | خروج از Grok / Quit |
+| `/plan [desc]` | ورود به حالت برنامه‌ریزی / Enter Plan mode |
+| `/view-plan` | مشاهده مجدد طرح ذخیره‌شده / Reopen saved plan |
+| `/context` | بررسی میزان مصرف پنجره کانتکست / Check context usage |
+| `/compact [hint]` | فشرده‌سازی تاریخچه گفتگو / Compact conversation history |
+| `/rewind` | بازگشت به یک پرامپت قبلی (فایل‌ها دست‌نخورده می‌مانند) / Rewind conversation |
+| `/new` (یا `/clear`) | شروع سشن جدید تمیز / Start a clean new session |
+| `/fork [--worktree]` | انشعاب سشن فعلی به یک سشن موازی / Fork session |
+| `/btw <question>` | پرسش جانبی بدون قطع کردن کار اصلی / Side question |
+| `/goal <objective>` | اجرای هدف‌محور چنددوره‌ای تا تحقق شرط پایان / Autonomous goal loop |
+| `/model <name>` | تغییر مدل فعال / Switch model |
+| `/effort` | تنظیم سطح استدلال مدل / Set reasoning effort |
+| `/usage` | مشاهده مصرف اعتبار / Check credit usage |
+| `/remember <note>` | ذخیره یک نکته در حافظه / Save memory note |
+| `/memory` | مرور و مدیریت حافظه‌ها / Browse memories |
+| `/skills`, `/hooks`, `/mcps`, `/plugins` | باز کردن پنجره مدیریت افزونه‌ها روی تب مربوطه / Extensions modal |
+| `/settings` | باز کردن تنظیمات TUI / Open settings modal |
+| `/quit` (یا `/exit`) | خروج از Grok / Quit |
 
 ---
 
@@ -86,12 +86,12 @@ grok export <id> out.md        # خروجی Markdown از سشن / Export transc
 
 | کلید / Key | عملکرد / Action |
 | --- | --- |
-| `Shift+Tab» | چرخش بین حالت‌ها: `Agent → Plan → Ask → Auto → Always-approve» |
-| `@path/to/file» | ارجاع مستقیم فایل یا پوشه در پرامپت / Mention file in prompt |
-| `Ctrl+T» | نمایش پنل Todoهای سشن / Toggle session todo pane |
-| `Ctrl+O» | فعال/غیرفعال کردن حالت Always-approve / Toggle always-approve |
-| `Esc Esc» (در حالت Idle) | باز کردن منوی `/rewind» / Open rewind picker |
-| `a» / `s» / `c» / `q» (در صفحه Plan) | تأیید (`a»)، درخواست اصلاح (`s»)، کامنت روی خط (`c»)، خروج (`q») |
+| `Shift+Tab` | چرخش بین حالت‌ها: `Agent → Plan → Ask → Auto → Always-approve` |
+| `@path/to/file` | ارجاع مستقیم فایل یا پوشه در پرامپت / Mention file in prompt |
+| `Ctrl+T` | نمایش پنل Todoهای سشن / Toggle session todo pane |
+| `Ctrl+O` | فعال/غیرفعال کردن حالت Always-approve / Toggle always-approve |
+| `Esc Esc` (در حالت Idle) | باز کردن منوی `/rewind` / Open rewind picker |
+| `a` / `s` / `c` / `q` (در صفحه Plan) | تأیید (`a`)، درخواست اصلاح (`s`)، کامنت روی خط (`c`)، خروج (`q`) |
 
 ---
 
