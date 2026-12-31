@@ -10,6 +10,14 @@ This course is a practical, bilingual (**Persian + English**), documentation-ver
 
 ---
 
+## مشاهده دوره در مرورگر / Read the Course in Your Browser
+
+برای مطالعه آسان، فایل `index.html` را در مرورگر باز کنید (با دوبار کلیک). این فایل کاملاً آفلاین است و به اینترنت یا سرور نیاز ندارد. پس از ویرایش فایل‌های `.md`، در پوشه اصلی دوره دستور `node build-html.mjs` را اجرا کنید تا فایل HTML دوباره ساخته شود. این اسکریپت فقط به Node.js نیاز دارد.
+
+Open `index.html` in your browser (double-click it) for an easier reading experience. It works completely offline and needs no server. After editing the `.md` files, run `node build-html.mjs` from the course root to rebuild it. The build script requires only Node.js.
+
+---
+
 ## فهرست کامل دوره / Complete Course Index
 
 | ماژول / Module | عنوان فارسی / English Title | مسیر / Path |
